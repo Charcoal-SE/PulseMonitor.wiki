@@ -2,7 +2,7 @@ Welcome to the PulseMonitor wiki!
 
 This is just a quick dump of how the thing is currently deployed.
 
-[tripleee](https://github.com/tripleee) runs Docker in an EC2 instance at 172.31.24.113 which currently also [ashish](https://github.com/fortunate-man) and [doublebeep](https://github.com/double-beep) have login rights to.
+[tripleee](https://github.com/tripleee) runs Docker in an EC2 instance at 52.208.37.129 which currently also [ashish](https://github.com/fortunate-man) and [doublebeep](https://github.com/double-beep) have login rights to.
 
 Within this instance, `pulsemonitor` and `halflife` are running as Docker images.
 
